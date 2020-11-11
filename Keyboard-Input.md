@@ -4,5 +4,6 @@ Kid.js adds a number of events making it simpler to attach code to a particular 
 function moveCharacterLeft() {
   xPosition = xPosition - 1
 }
+
 addEventListener('arrowleft', moveCharacterLeft)
 ```
