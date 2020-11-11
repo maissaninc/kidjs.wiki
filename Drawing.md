@@ -1,3 +1,9 @@
+The drawing commands and properties are modelled after the Canvas API, with a few key differences. 
+
+- Angles are specified in degrees rather than radians.
+- Fills and strokes are applied automatically.
+- The canvas element is added automatically to the DOM, and there is no need to first create a context.
+
 ## Drawing Commands
 
 ### arc
