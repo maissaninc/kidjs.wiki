@@ -5,5 +5,5 @@ function moveCharacterLeft() {
   xPosition = xPosition - 1
 }
 
-addEventListener('arrowleft', moveCharacterLeft)
+addEventListener("arrowleft", moveCharacterLeft)
 ```
