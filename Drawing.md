@@ -4,11 +4,10 @@ The drawing commands and properties are modelled after the Canvas API, with a fe
 - Fills and strokes are applied automatically.
 - A canvas element is added automatically to the DOM, and there is no need to first create a context.
 
-***
-
 ## Drawing Commands
 
 ### arc
+
 ```javascript
 arc(x, y, radius, angle1, angle2)
 ```
