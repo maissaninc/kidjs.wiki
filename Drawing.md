@@ -97,8 +97,6 @@ writeln(text)
 ```
 Write the text `text` at the current pen position and move the pen position to the beginning of the next line.
 
-***
-
 ## Drawing Properties
  
 ### fillStyle
