@@ -2,7 +2,9 @@ The drawing commands and properties are modelled after the Canvas API, with a fe
 
 - Angles are specified in degrees rather than radians.
 - Fills and strokes are applied automatically.
-- The canvas element is added automatically to the DOM, and there is no need to first create a context.
+- A canvas element is added automatically to the DOM, and there is no need to first create a context.
+
+***
 
 ## Drawing Commands
 
@@ -47,6 +49,13 @@ drawImage(filename, x, y, width, height)
 ```
 Draw an image with the URL specified in `filename` at point `x, y`. You may optionally specify a `width` and `height`.
 
+### fillCircle
+
+```
+fillCircle(x, y, radius)
+```
+Draw a filled circle centered at the point `x, y` with radius `radius`.
+
 ### fillRect
 
 ```javascript
@@ -88,3 +97,42 @@ Write the text `text` at the current pen position.
 writeln(text)
 ```
 Write the text `text` at the current pen position and move the pen position to the beginning of the next line.
+
+***
+
+## Drawing Properties
+ 
+### fillStyle
+
+```javascript
+fillStyle = "red"
+```
+Set the current fill color.
+
+### font
+
+```javascript
+font = "Arial 30px"
+```
+Set the current font style and size.
+
+### lineWidth
+
+```javascript
+lineWidth = 10
+```
+Set the current line width.
+
+### strokeStyle
+
+```javascript
+strokeStyle = 'red'
+```
+Set the current stroke color.
+
+### textAlign
+
+```javascript
+textAlign = "center"
+```
+Set horizontal text alignment. Acceptable values include `left`, `right` and `center`.
