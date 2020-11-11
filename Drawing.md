@@ -123,7 +123,7 @@ Set the current line width.
 ### strokeStyle
 
 ```javascript
-strokeStyle = 'red'
+strokeStyle = "red"
 ```
 Set the current stroke color.
 
