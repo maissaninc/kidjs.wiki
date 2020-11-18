@@ -1,9 +1,9 @@
-The framework adds a number of events making it simpler respond to device orientation and movements. 
-
 - If permission is required for access to the Device Orientation API, the framework will prompt automatically.
 - In some cases HTTPS is required to access the Device Orientation API.
 
 ## Events
+
+The framework adds a number of events making it simpler respond to device orientation and movements. 
 
 ### tiltleft
 
