@@ -11,7 +11,7 @@ The framework adds a number of events making it simpler respond to device orient
 
 A `tiltleft` event is triggered when the device is tilted to the left more than the threshold of 10 degrees.
 
-```
+```javascript
 function myFunction() {
   clear()
   write('Tilting left')
@@ -24,7 +24,7 @@ addEventListener("tiltleft", myFunction)
 
 A `tiltright` event is triggered when the device is tilted to the right more than the threshold of 10 degrees.
 
-```
+```javascript
 function myFunction() {
   clear()
   write('Tilting right')
@@ -37,7 +37,7 @@ addEventListener("tiltright", myFunction)
 
 A `tiltup` event is triggered when the device is tilted up (or forward) more than the threshold of 10 degrees.
 
-```
+```javascript
 function myFunction() {
   clear()
   write('Tilting up')
@@ -50,7 +50,7 @@ addEventListener("tiltup", myFunction)
 
 A `tiltdown` event is triggered when the device is tilted down (or backward) more than the threshold of 10 degrees.
 
-```
+```javascript
 function myFunction() {
   clear()
   write('Tilting down')
