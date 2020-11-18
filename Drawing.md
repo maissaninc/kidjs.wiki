@@ -6,7 +6,7 @@ The drawing commands and properties are modelled after the Canvas API, with a fe
 
 - Angles are specified in degrees rather than radians.
 - Fills and strokes are applied automatically.
-- You may pass coordinates as percentage in a string, for example `moveTo('50%', '50%')
+- You may pass coordinates as percentage in a string, for example `moveTo('50%', '50%')`
 
 ### arc
 
