@@ -1,4 +1,8 @@
-The framework adds a number of events making it simpler to attach code to a particular keypress. The following example adjusts the value of the variable `xPosition` when the left arrow key is pressed.
+## Events 
+
+The framework adds a number of events making it simpler to attach code to particular keypresses, without needed to inspect the event object, or understand character codes.
+
+### arrowleft
 
 ```javascript
 function myFunction() {
@@ -6,4 +10,34 @@ function myFunction() {
 }
 
 addEventListener("arrowleft", myFunction)
+```
+
+### arrowright
+
+```javascript
+function myFunction() {
+  writeln('You pressed right')
+}
+
+addEventListener("arrowright", myFunction)
+```
+
+### arrowup
+
+```javascript
+function myFunction() {
+  writeln('You pressed up')
+}
+
+addEventListener("arrowup", myFunction)
+```
+
+### arrowdown
+
+```javascript
+function myFunction() {
+  writeln('You pressed down')
+}
+
+addEventListener("arrowdown", myFunction)
 ```
