@@ -14,7 +14,7 @@ A `tiltleft` event is triggered when the device is tilted to the left more than 
 ```javascript
 function myFunction() {
   clear()
-  write('Tilting left')
+  write("Tilting left")
 }
 
 addEventListener("tiltleft", myFunction)
@@ -27,7 +27,7 @@ A `tiltright` event is triggered when the device is tilted to the right more tha
 ```javascript
 function myFunction() {
   clear()
-  write('Tilting right')
+  write("Tilting right")
 }
 
 addEventListener("tiltright", myFunction)
@@ -40,7 +40,7 @@ A `tiltup` event is triggered when the device is tilted up (or forward) more tha
 ```javascript
 function myFunction() {
   clear()
-  write('Tilting up')
+  write("Tilting up")
 }
 
 addEventListener("tiltup", myFunction)
@@ -53,7 +53,7 @@ A `tiltdown` event is triggered when the device is tilted down (or backward) mor
 ```javascript
 function myFunction() {
   clear()
-  write('Tilting down')
+  write("Tilting down")
 }
 
 addEventListener("tiltdown", myFunction)
