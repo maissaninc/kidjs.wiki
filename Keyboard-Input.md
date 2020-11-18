@@ -1,6 +1,6 @@
 ## Events 
 
-The framework adds a number of events making it simpler to attach code to particular keypresses, without needed to inspect the event object, or understand character codes.
+The framework adds a number of events making it simpler to attach code to particular keypresses, without needing to inspect the event object, or understand character codes.
 
 ### arrowleft
 
