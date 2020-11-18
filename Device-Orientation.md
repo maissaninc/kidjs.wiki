@@ -1,3 +1,5 @@
+The framework provides simplified access to the Device Orientation and Device Motion APIs.
+
 - If permission is required for access to the Device Orientation API, the framework will prompt automatically.
 - In some cases HTTPS is required to access the Device Orientation API.
 
